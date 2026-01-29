@@ -1,0 +1,636 @@
+﻿Chapter 3
+
+Spectral Foundations in
+Operator-First Quantum Theory
+From State Space to Spectral Topology:
+
+An Operator-First Foundation
+Enter Yourname
+
+Abstract
+This book develops an operator-first, spectral foundation for quantum
+theory, emphasizing that the essential physical content of quantum
+systems is not carried by state vectors or time-domain trajectories, but
+by the spectral structure of operators acting on an appropriate state
+space.
+The exposition begins by reinterpreting the notion of state space itself.
+Rather than treating states as primary objects, states are understood as
+spectral configurations defined relative to families of operators and their
+projection structures. This shift naturally leads to a framework in which
+observables, measurement, and physical reality are encoded in spectral
+properties rather than in particular linear representations.
+Spectral decomposition and functional calculus are then presented not
+merely as technical tools, but as structural principles. Operators are
+shown to act on systems primarily by organizing and transforming their
+spectra, with dynamics emerging as spectral action rather than as the
+solution of differential equations in time. This viewpoint unifies measure-
+ment, evolution, and stability within a single spectral language.
+Special attention is devoted to unbounded operators, whose domains,
+closures, and self-adjoint extensions are treated as integral components of
+physical theory rather than as mathematical subtleties. Self-adjointness is
+interpreted as a structural condition that guarantees spectral legitimacy,
+while different self-adjoint realizations correspond to distinct physical
+models.
+The resolvent is introduced as a central analytic object and interpreted as
+a spectral microscope: a probe that reveals fine-grained spectral topology
+through its singularities, analytic behavior, and norm growth. Spectral
+projections, stability, and sensitivity to perturbations are derived from
+the resolvent’s structure, establishing it as the primary carrier of spectral
+information.
+Perturbation theory is reformulated as spectral deformation. Rather
+than focusing on eigenvalue shifts or state corrections, perturbations are
+
+
+
+understood as geometric and analytic deformations of spectral topology.
+This perspective clarifies the distinction between stable discrete structures
+and fragile continuous components, and prepares the ground for the
+analysis of resonances and irreversible phenomena.
+Resonances, decay, and instability are treated as intrinsic spectral features
+arising from the analytic continuation of the resolvent. Unstable states
+are not anomalies of the formal theory, but natural expressions of spectral
+singularities governing long-time behavior. Scattering theory is finally
+incorporated as a statement about spectral invariance and connectivity:
+asymptotic behavior emerges from the global organization of spectral
+components rather than from explicit state trajectories.
+Taken together, Chapters 1–7 establish a unified operator-first and spec-
+tral framework in which quantum theory is understood as the study of
+spectral topology, analytic structure, and operator-defined invariants.
+This foundation prepares the conceptual and mathematical ground for
+subsequent developments, including arithmetic operators, spectral geom-
+etry, and the SMRK program, while remaining fully consistent with the
+standard formalism of quantum mechanics.
+
+1 Operators and the State Space of Quantum Mechanics
+
+1.1 State Space
+
+The fundamental mathematical object of quantum mechanics is the state space, which is modeled
+as a complex Hilbert space H. This space serves as the carrier of the states of a physical system
+and provides a natural framework for the definition of the inner product, norm, and convergence.
+From the physical point of view, a vector in H is not itself a physical state, but rather a
+representation of a state. A physical state is determined by an equivalence class of vectors
+differing by a nonzero complex scalar. Already at this level it becomes apparent that the essential
+information is not contained in a particular linear representation, but in structures that are
+invariant under this choice.
+From a more modern perspective, a state can be understood not merely as a point in a linear
+space, but as an object characterized by its projection properties with respect to the spectral
+decompositions of relevant operators. The state space thus does not function merely as a linear
+container, but as an environment in which spectral relations between operators and measurable
+quantities are realized.
+
+1.2 Linear Operators as Physical Observables
+
+In quantum mechanics, physical observables are represented by linear operators acting on the state
+space H. The requirement of linearity ensures compatibility with the principle of superposition,
+while further properties of operators are dictated by their physical interpretation.
+A central role is played by self-adjoint operators, whose spectra are real and allow a direct
+interpretation of eigenvalues as possible outcomes of measurements. Eigenvectors (or, more
+precisely, eigenspaces) determine the projection structure through which the state of the system
+is reduced during measurement.
+It is important to emphasize that the physical meaning of an operator is not determined by its
+explicit algebraic form, but by the structure of its spectrum and the associated projections. The
+
+85
+
+
+
+linear action of the operator is a technical means, whereas the carrier of physical information is
+the spectral decomposition.
+
+1.3 The Spectrum as the Carrier of Physical Information
+
+To every self-adjoint operator A one associates a spectrum σ(A), which may be discrete, continu-
+ous, or of mixed type. This spectrum determines not only the possible measurement outcomes,
+but also the manner in which the state space decomposes into invariant subspaces.
+From this viewpoint, an operator is best understood as a spectral object: its action is fully
+characterized by its spectral measure and the associated projection-valued decomposition. The
+linear-algebraic representation is secondary and often basis-dependent, whereas the spectral
+structure is invariant.
+This perspective becomes particularly important in the case of unbounded operators, where
+questions of domain, closure, and self-adjointness cannot be separated from spectral analysis.
+Here it becomes clear that the spectrum is not an auxiliary notion, but the central object of the
+theory.
+
+1.4 Measurement and Projection Structure
+
+The process of measurement can be described mathematically using projection operators associ-
+ated with the spectral decomposition of the measured observable. The probability of individual
+outcomes is determined by projecting the state vector onto the corresponding spectral subspaces.
+State reduction after measurement is therefore not a general property of linear operators, but
+a direct consequence of their spectral structure. The collapse of the state can be understood
+as a loss of coherence between different spectral components, rather than as a violation of the
+linearity of the dynamical equations.
+
+1.5 Remark on the Spectral Interpretation
+
+Although quantum mechanics is traditionally formulated in the language of linear operators on a
+Hilbert space, a deeper analysis reveals that the decisive role is played by their spectra and the
+associated projection structures. The linear formalism serves as a technical apparatus, while the
+physical content is carried by the spectral properties of operators.
+This viewpoint does not contradict the classical formulation of quantum mechanics, but rather
+refines and unifies it, especially in the context of unbounded operators, continuous spectra, and
+general measurement schemes.
+
+2 Spectral Decomposition of Operators and Functional Calculus
+
+2.1 Motivation for Spectral Decomposition
+
+In quantum mechanics, many fundamental problems reduce to the study of self-adjoint operators.
+These operators represent physical observables, and their spectra determine the possible outcomes
+of measurements. For this reason, spectral analysis occupies a central position both in the
+mathematical formalism and in the physical interpretation of the theory.
+Spectral decomposition allows an operator to be decomposed into elementary components
+corresponding to different parts of its spectrum. This decomposition provides a unified framework
+
+86
+
+
+
+for describing both discrete and continuous spectra and forms a natural bridge between abstract
+operator theory and experimentally measurable quantities.
+
+2.2 The Spectral Theorem for Self-Adjoint Operators
+
+The fundamental result of the theory is the spectral theorem for self-adjoint operators. It
+guarantees that to every self-adjoint operato∫r A on a Hilbert space there corresponds a projection-
+valued measure E(λ) such that
+
+A = λ dE(λ).
+σ(A)
+
+This representation does not merely express a formal decomposition of the operator, but reveals
+its intrinsic structure: the operator is completely determined by its spectrum and the associated
+projections. The linear action of the operator on state vectors arises from the integration of
+elementary spectral contributions.
+From a physical point of view, the projections E(∆) correspond to measurable events, namely the
+statement that the result of a measurement lies within a given set ∆ ⊂ R. The spectral theorem
+thus provides a precise mathematical formulation of the postulates of quantum measurement.
+
+2.3 Discrete and Continuous Spectrum
+
+The spectrum of an operator may exhibit different characteristics. A discrete spectrum consists
+of isolated eigenvalues with corresponding eigenvectors, while a continuous spectrum manifests
+itself through the absence of normalizable eigenstates and requires a description in terms of
+generalized eigenfunctions.
+From the perspective of spectral decomposition, both types of spectrum are treated in a unified
+manner through the projection-valued measure. The distinction lies not in the principle of
+decomposition, but in the analytic properties of the projections and the topology of the state
+space.
+This unified viewpoint emphasizes that the distinction between discrete and continuous spectrum
+is not fundamental from the structural point of view, but reflects specific physical properties of
+the system under consideration.
+
+2.4 Functional Calculus
+
+Spectral decomposition enables the introduction of functional calculus for self-adjoint operators.
+Given a suitable function f , one can define∫the operator
+
+f(A) = f(λ) dE(λ),
+σ(A)
+
+which admits a clear physical interpretation.
+This apparatus is particularly important for the description of time evolution, where the exponen-
+tial of the Hamiltonian appears in the form of a unitary evolution operator. Functional calculus
+thus shows that the dynamics of a quantum system is naturally expressible as a transformation
+of the spectrum, rather than merely as a formal solution of differential equations.
+
+2.5 Spectral Interpretation of Dynamics
+
+The time evolution of states is generated by the Hamiltonian, whose spectral properties determine
+the character of the system’s dynamics. A discrete spectrum leads to quasiperiodic behavior,
+
+87
+
+
+
+whereas a continuous spectrum is associated with dissipative or scattering phenomena.
+From this perspective, dynamics can be understood as a flow of phases assigned to individual
+spectral components. The evolution of a state is therefore not primarily a motion of vectors in a
+linear space, but a coordinated transformation of the spectral contributions from which the state
+is composed.
+
+2.6 Remark on the Spectral Viewpoint
+
+Spectral decomposition and functional calculus demonstrate that the essential physical information
+is contained in the spectrum of operators and in its projection structure. The linear-algebraic
+apparatus serves as a means for manipulating these objects, whereas the substantive content of
+the theory is determined by spectral properties.
+This viewpoint provides a unified explanation of measurement, dynamics, and stability of quantum
+systems, and prepares the ground for the study of more advanced structures such as unbounded
+operators, resolvents, and spectral singularities.
+
+3 Unbounded Operators, Domains, and Self-Adjointness
+
+3.1 Unbounded Operators in Quantum Mechanics
+
+In quantum mechanics, one naturally encounters operators that are not bounded on the entire
+Hilbert space. Typical examples include the position and momentum operators, as well as
+Hamiltonians of realistic physical systems. Such operators cannot be understood as everywhere-
+defined linear maps, but rather as objects acting on suitably chosen subspaces of the state
+space.
+From the mathematical point of view, it is therefore essential to distinguish clearly between an
+operator and its domain. An unbounded operator A is defined only on a dense subset D(A) ⊂ H,
+and its properties cannot be studied independently of this choice.
+From the physical perspective, this fact reflects the reality that not all vectors in the Hilbert space
+correspond to physically admissible states for a given observable. The domain of an operator is
+thus not a technical detail, but an integral part of the physical specification of the system.
+
+3.2 Closedness and Closability
+
+For unbounded operators, the notion of closedness plays a fundamental role. An operator is
+called closed if its graph is a closed subset of the Cartesian product H×H. This property ensures
+stability under limiting processes and is indispensable for a consistent spectral analysis.
+Many physically relevant operators are not closed, but are closable. This means that they admit
+a closure, which extends the original operator to a closed one. In practice, one therefore works
+not with the original operator, but with its closure, which carries the physically meaningful
+spectral information.
+From this viewpoint, closedness can be regarded as a condition for the existence of a well-defined
+spectrum. An operator that is neither closed nor closable cannot be interpreted as a physical
+observable.
+
+88
+
+
+
+3.3 Symmetry and Self-Adjointness
+
+The symmetry of an operator, defined by the relation
+
+⟨Aψ, ϕ⟩ = ⟨ψ,Aϕ⟩ for all ψ, ϕ ∈ D(A),
+
+is a necessary, but not sufficient, condition for the physical interpretation of an operator as an
+observable.
+The decisive property is self-adjointness, which guarantees the reality of the spectrum and the
+existence of a spectral decomposition. For unbounded operators, self-adjointness is not merely
+an algebraic property, but is intimately tied to the choice of domain. Two different self-adjoint
+extensions of the same symmetric operator may lead to different spectral properties.
+This fact has a direct physical consequence: the choice of a self-adjoint extension corresponds to
+the choice of boundary conditions or, more generally, to the specification of the physical model.
+
+3.4 Deficiency Indices and Spectral Structure
+
+The theory of deficiency indices provides a systematic tool for studying self-adjoint extensions of
+symmetric operators. These indices determine whether self-adjoint extensions exist and, if so,
+how many such extensions there are.
+From the spectral point of view, deficiency indices can be interpreted as a measure of indeterminacy
+in the specification of the spectral structure of an operator. If the indices vanish, the spectral
+structure is uniquely determined. Otherwise, there exists a family of possible spectra, each
+corresponding to a different physical realization of the system.
+This perspective emphasizes that the spectrum is not solely determined by the algebraic properties
+of an operator, but depends sensitively on its domain and on the manner in which it is closed.
+
+3.5 Self-Adjointness and Time Evolution
+
+The self-adjointness of the Hamiltonian is a crucial condition for the existence of unitary time
+evolution. Stone’s theorem guarantees that to every self-adjoint operator there corresponds a
+one-parameter group of unitary operators describing the temporal evolution of the system.
+From the viewpoint of spectral decomposition, this evolution is realized through phase factors
+associated with individual spectral components. The stability and reversibility of the dynamics
+are therefore direct consequences of the spectral properties of the Hamiltonian.
+This relation once again confirms that the dynamics of a quantum system is fundamentally a
+spectral phenomenon, while differential equations serve as its formal representation.
+
+3.6 Remark on the Spectral Role of Domains
+
+The analysis of unbounded operators shows that the domain of an operator is an essential part
+of its physical interpretation. Spectrum, self-adjointness, and time evolution cannot be separated
+from the question of the space on which the operator acts.
+From this perspective, an operator can be said to “live” not merely in the Hilbert space, but in
+the refined structure formed by its domain, its closure, and its spectral properties. The linear
+formalism provides the framework, but the actual content of the theory is determined by the
+spectral topology of these objects.
+
+89
+
+
+
+4 Resolvent, Spectral Projections, and Stability
+
+4.1 The Resolvent Operator
+
+Let A be a self-adjoint operator on a Hilbert space H. For complex numbers z not belonging to
+the spectrum σ(A), the operator (A− zI) is invertible, and its inverse
+
+R(z) = (A− zI)−1
+
+is called the resolvent of A at the point z.
+Although A may be unbounded, the resolvent R(z) is a bounded operator for all z ∈ C \ σ(A).
+This fact allows unbounded operators to be studied through families of bounded operators
+parameterized by the complex spectral variable.
+From the operator-first viewpoint, the resolvent is not a secondary construction, but a primary
+analytic object through which the operator reveals its spectral organization.
+
+4.2 Analytic Structure and Spectral Detection
+
+The resolvent is an analytic operator-valued function on the resolvent set ρ(A) = C \ σ(A).
+Singularities of this function correspond precisely to spectral points of the operator.
+In this sense, the resolvent functions as a spectral microscope: by probing the operator with
+complex spectral parameters, one detects fine-grained spectral features that are not accessible
+through direct inspection of eigenvectors or algebraic expressions.
+Isolated poles of the resolvent correspond to discrete eigenvalues, while branch cuts and non-
+isolated singular behavior reflect continuous or unstable spectral components. The local behavior
+of the resolvent thus encodes detailed information about the spectral topology of the operator.
+
+4.3 Spectral Projections from the Resolvent
+
+Spectral projections can be constructed directly from the resolvent by contour integration in the
+complex plane. For a closed contour Γ enclo∮sing a portion of the spectrum, one defines
+
+PΓ = 1 (A− zI)−1
+2 dz.
+πi Γ
+
+This formula shows that projections are derived from the analytic structure of the resolvent. In
+the operator-first interpretation, projections are not primitive objects but spectral summaries
+extracted from the resolvent.
+Physically, these projections correspond to idealized measurements that isolate spectral regions.
+Conceptually, they demonstrate how measurement theory emerges from the analytic properties
+of operators rather than being imposed independently.
+
+4.4 Resolvent Norms and Spectral Stability
+
+The stability of spectral features under perturbations is closely linked to the behavior of the
+resolvent norm. Regions where the resolvent remains uniformly bounded correspond to stable
+spectral configurations, while large resolvent norms signal spectral sensitivity or instability.
+From the perspective of the spectral microscope, instability appears as a magnification effect:
+small perturbations of the operator lead to large changes in the resolvent near certain spectral
+regions. This behavior is particularly pronounced near continuous spectra and spectral thresholds.
+
+90
+
+
+
+Stability is therefore not characterized solely by the persistence of eigenvalues, but by the global
+analytic behavior of the resolvent as a function of the spectral parameter.
+
+4.5 Physical Interpretation of Resolvent-Based Stability
+
+In physical terms, sharply localized spectral features correspond to well-isolated resolvent
+singularities, indicating robust and long-lived states. Diffuse or unstable phenomena are reflected
+in broad or highly sensitive resolvent behavior.
+This interpretation is especially relevant in contexts such as scattering theory and resonance
+phenomena, where the resolvent encodes decay rates, lifetimes, and transition structures that are
+invisible at the level of static spectra.
+
+4.6 Remark on the Spectral-Microscopic Viewpoint
+
+The interpretation of the resolvent as a spectral microscope unifies spectral analysis, stability
+theory, and physical interpretation within a single operator-theoretic framework. Rather than
+cataloging spectral values, one studies how spectral structures respond to analytic probing.
+This viewpoint prepares the conceptual ground for the analysis of resonances, scattering, and
+spectral deformation, where the resolvent becomes the primary carrier of both mathematical and
+physical information.
+
+5 Resolvent, Spectral Projections, and Stability
+
+5.1 The Resolvent Operator
+
+Let A be a self-adjoint operator on a Hilbert space H. For complex numbers z not belonging to
+the spectrum σ(A), the operator (A− zI) is invertible, and its inverse
+
+R(z) = (A− zI)−1
+
+is called the resolvent of A at the point z.
+The resolvent is a bounded operator for all z ∈ C \ σ(A), even when A itself is unbounded.
+This property makes the resolvent a powerful analytical tool, allowing one to study unbounded
+operators through families of bounded ones.
+From a spectral perspective, the resolvent encodes complete information about the spectrum
+of the operator. Singularities of the resolvent correspond precisely to spectral points, and the
+behavior of R(z) near the spectrum reflects its local structure.
+
+5.2 Analytic Properties of the Resolvent
+
+The resolvent is an analytic operator-valued function of the complex parameter z on the resolvent
+set ρ(A) = C \ σ(A). This analyticity plays a crucial role in spectral theory, enabling the use of
+complex-analytic techniques in the study of operators.
+In particular, the growth behavior of the resolvent near the real axis provides insight into the
+nature of the spectrum. Isolated poles correspond to discrete eigenvalues, while branch-type
+singularities are associated with continuous spectral components.
+The resolvent identity further reveals the internal coherence of the theory by relating the resolvents
+at different spectral parameters. This identity forms the algebraic basis for perturbative and
+stability analyses.
+
+91
+
+
+
+5.3 Spectral Projections via the Resolvent
+
+Spectral projections can be constructed using the resolvent through contour integration in the
+complex plane. Given a closed contour Γ enclosing a portion of the spectrum, the associated
+projection operator is defined by
+
+∮
+PΓ = 1
+
+2 (A− zI)−1 dz.
+πi Γ
+
+This construction shows that spectral projections are derived objects, obtained from the analytic
+structure of the resolvent. The projection isolates the spectral components of the operator
+corresponding to the enclosed region of the spectrum.
+From the physical point of view, these projections correspond to idealized measurements that
+distinguish between different spectral regions. The resolvent thus serves as a bridge between
+analytic operator theory and the projection-based description of measurement.
+
+5.4 Stability of the Spectrum
+
+The stability of the spectrum under perturbations is a central issue in both mathematics
+and physics. Small changes in the operator may lead to significant changes in the spectrum,
+particularly in the presence of continuous spectral components.
+The resolvent provides a natural framework for analyzing stability. If the resolvent varies
+continuously with respect to perturbations, one can infer stability properties of the spectrum.
+Conversely, instability often manifests itself through the emergence of large resolvent norms near
+certain spectral regions.
+This viewpoint highlights that spectral stability is not merely a question of eigenvalues, but of
+the global behavior of the resolvent as an analytic object.
+
+5.5 Physical Interpretation of Resolvent Stability
+
+In physical terms, stability of the resolvent is closely related to the robustness of observed
+phenomena. Sharp spectral features correspond to well-isolated poles of the resolvent, while
+broad or unstable features are reflected in diffuse or highly sensitive resolvent behavior.
+This interpretation is particularly relevant in scattering theory and resonance phenomena, where
+the resolvent encodes information about transient states and decay processes.
+Thus, the resolvent serves not only as a mathematical device, but as a conceptual tool for
+understanding the stability and instability of physical systems.
+
+5.6 Remark on the Resolvent-Centered Viewpoint
+
+The resolvent-centered approach emphasizes that spectral properties are best understood through
+analytic structures rather than purely algebraic ones. Projections, spectra, and stability properties
+all emerge naturally from the behavior of the resolvent.
+This perspective prepares the ground for the study of resonances, scattering theory, and non-self-
+adjoint extensions, where the resolvent becomes the primary carrier of physical and mathematical
+information.
+
+92
+
+
+
+6 Resolvents, Resonances, and Unstable States
+
+6.1 Operator-First Viewpoint
+
+In the operator-first formulation of quantum theory, physical phenomena are not described
+primarily in terms of trajectories, wavefunctions, or time-dependent amplitudes, but as structural
+properties of operators acting on a state space. Within this viewpoint, the resolvent of an
+operator plays a privileged role, as it encodes the full spectral and dynamical content of the
+system in a single analytic object.
+Rather than treating the resolvent as a secondary construction derived from an operator, the
+operator-first perspective regards the resolvent as a primary probe of physical behavior. Spectral
+points, resonances, and instabilities are revealed directly through the analytic structure of the
+resolvent, without reference to explicit eigenstates.
+
+6.2 Resonances as Spectral Singularities
+
+Resonances arise in systems where bound states interact with a continuum. From the operator-first
+perspective, resonances are not eigenvalues in the traditional sense, but manifest as singularities
+of the analytically continued resolvent.
+These singularities typically appear as poles located off the real axis on unphysical sheets of
+the complex energy plane. Their position encodes both the energy and the decay rate of the
+associated unstable state.
+This description emphasizes that resonances are inherently spectral phenomena. They are
+defined not by vectors in the Hilbert space, but by the analytic behavior of the resolvent as an
+operator-valued function.
+
+6.3 Analytic Continuation of the Resolvent
+
+To access resonances, one extends the resolvent beyond the real axis through analytic continuation.
+This procedure reveals spectral structures that are invisible in the self-adjoint framework restricted
+to real energies.
+In the operator-first language, analytic continuation is not an auxiliary trick, but a natural
+extension of spectral analysis. It allows the operator to be probed beyond its stable spectral
+regime and exposes latent dynamical features encoded in its structure.
+The resulting complex spectral data provide a unified description of scattering, metastability,
+and decay within a single operator-theoretic framework.
+
+6.4 Unstable States and Spectral Decay
+
+Unstable states correspond to spectral components that do not persist under time evolution. In
+the operator-first picture, instability is not defined by the failure of a state vector to remain
+normalized, but by the presence of non-real spectral singularities governing the long-time behavior
+of observables.
+Time evolution generated by the Hamiltonian can be analyzed spectrally through the resolvent.
+Exponential decay laws arise from isolated resonance poles, while more complex decay patterns
+reflect branch cuts and continuous spectral components.
+Thus, decay and irreversibility are not imposed externally, but emerge from the spectral topology
+of the operator.
+
+93
+
+
+
+6.5 Scattering and Resolvent Structure
+
+Scattering theory finds a natural formulation in terms of the resolvent. Incoming and outgoing
+asymptotic behavior is encoded in boundary values of the resolvent near the continuous spectrum.
+From the operator-first standpoint, scattering is a manifestation of how the resolvent connects
+different spectral regions. The scattering matrix can be understood as a derived object, obtained
+from the resolvent rather than introduced as an independent construct.
+This reinforces the idea that the resolvent serves as the central carrier of physical information,
+while other quantities are secondary projections of its structure.
+
+6.6 SMRK-Oriented Interpretation
+
+In the SMRK framework, operators are treated as fundamental spectral generators rather than
+as mere quantizations of classical observables. Resonances and unstable states are interpreted as
+intrinsic features of the operator’s spectral geometry.
+The resolvent acts as a spectral microscope, revealing fine-grained structures that govern dynamics,
+stability, and decay. In this sense, unstable states are not anomalies or pathologies, but natural
+expressions of spectral complexity.
+This interpretation aligns with a broader operator-first philosophy in which physical laws are
+encoded in spectral relations and analytic structures, rather than in explicit time-domain evolution
+equations.
+
+6.7 Remark on Spectral Irreversibility
+
+The operator-first analysis of resonances clarifies the origin of irreversibility in quantum systems.
+While the underlying operator may be self-adjoint, its analytically continued resolvent exhibits
+structures that break time-reversal symmetry at the spectral level.
+Irreversibility thus emerges not from a modification of the dynamical laws, but from the spectral
+organization of the operator. This viewpoint provides a coherent framework for understanding
+decay, dissipation, and the arrow of time within a rigorously operator-based theory.
+
+7 Scattering Theory and Spectral Invariance
+
+7.1 Scattering in the Operator-First Framework
+
+In the operator-first formulation, scattering theory is not introduced as a separate dynamical
+scheme, but arises naturally from the spectral topology of operators. Physical processes tradi-
+tionally described by asymptotic states and wave packets are reinterpreted as relations between
+spectral regions encoded by the resolvent.
+From this viewpoint, scattering does not primarily concern trajectories or time-domain evolution,
+but the manner in which the operator connects incoming and outgoing spectral components.
+The emphasis shifts from states to operators, and from temporal evolution to spectral structure.
+
+7.2 Resolvent as a Spectral Probe
+
+Throughout the preceding chapters, the resolvent has emerged as a central analytic object. In
+scattering theory, its role becomes explicit: the resolvent acts as a spectral probe, interrogating
+how perturbations deform the spectral topology of the operator.
+
+94
+
+
+
+Boundary values of the resolvent near the continuous spectrum encode the asymptotic behavior
+of physical processes. Scattering amplitudes and transition probabilities are derived quantities,
+obtained from the analytic structure of the resolvent rather than postulated independently.
+This perspective unifies scattering with resonance theory and spectral stability within a single
+operator-theoretic framework.
+
+7.3 Wave Operators and Spectral Relations
+
+Wave operators are traditionally introduced to compare the dynamics of an interacting system
+with a reference free system. In the operator-first language, they express spectral relations
+between two operators rather than mappings between explicit state trajectories.
+Their existence and completeness are determined by spectral properties such as absolute continuity
+and the absence of singular spectral components. Thus, wave operators reflect the compatibility
+of spectral topologies between different operator realizations.
+
+7.4 Spectral Invariance under Scattering
+
+A central result of scattering theory is the invariance of certain spectral components under
+interaction. In particular, the absolutely continuous part of the spectrum often remains stable
+under a broad class of perturbations.
+From the operator-first perspective, spectral invariance is not a coincidence but a structural
+property of the resolvent. Perturbations that do not alter the global spectral topology preserve
+scattering channels, even though local spectral features may be deformed.
+This invariance explains why scattering phenomena exhibit universal characteristics largely
+independent of microscopic details.
+
+7.5 Operator-First Dynamics and Asymptotic Behavior
+
+Asymptotic dynamics emerges from the long-range spectral organization of the operator. Instead
+of tracking the time evolution of individual states, operator-first dynamics examines how spectral
+components separate, persist, or interfere at infinity.
+Scattering processes thus correspond to stable spectral pathways encoded in the resolvent. The
+arrow from incoming to outgoing configurations is a manifestation of spectral organization rather
+than an imposed temporal boundary condition.
+
+7.6 SMRK-Calibrated Interpretation
+
+Within the SMRK framework, scattering theory is interpreted as a statement about spectral
+connectivity. Operators act as generators of spectral relations, and scattering reveals how these
+relations remain invariant under admissible deformations.
+The resolvent, functioning as a spectral probe, exposes invariant structures that govern transport,
+interaction, and stability. This interpretation aligns scattering theory with the broader operator-
+first philosophy developed throughout the preceding chapters.
+
+7.7 Remark on Unified Spectral Topology
+
+Taken together, the analysis of resolvents, resonances, perturbations, and scattering demonstrates
+that spectral topology provides a unifying language for quantum theory. Dynamics, stability,
+
+95
+
+
+
+and asymptotic behavior are all expressions of how operators organize their spectra.
+In this unified view, scattering theory does not introduce new principles, but completes the
+operator-first narrative by revealing the invariant spectral structures that persist across interac-
+tions.
+
+96
